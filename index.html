@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vanes Wedding Organizer - Wujudkan Pernikahan Impian Anda</title>
+  <meta name="description" content="Vanes Wedding Organizer & Planner profesional untuk pernikahan adat, modern, intimate, hingga grand ballroom. Layanan all-in transparan, tanpa stres, dan tak terlupakan.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              maroon: '#7E2432',
+              maroonDark: '#5D1723',
+              maroonLight: '#A33748',
+              cream: '#FAF6F0',
+              creamLight: '#FDFBF7',
+              creamDark: '#F0E8DE',
+              forest: '#14382F',
+              forestDark: '#0D2720',
+              gold: '#C5A880',
+              goldDark: '#A6885F',
+              goldLight: '#EAD9C3',
+              charcoal: '#1F1A18',
+              muted: '#665F59',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            cormorant: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-creamLight text-brand-charcoal font-sans antialiased selection:bg-brand-maroon selection:text-white">
+
+  <!-- TOP BAR NOTICE (Optional Announcement) -->
+  <div class="bg-brand-maroonDark text-white/90 text-xs py-2 px-4 text-center font-medium tracking-wide">
+    <p>✨ <strong>Promo Spesial Bulan Ini:</strong> Dapatkan Cashback Hingga Rp 5.000.000 + Bonus 360 Photobooth untuk Booking Paket Ballroom & Intimate! <a href="#promo" class="underline hover:text-brand-goldLight ml-1">Klaim Promo &rarr;</a></p>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header id="main-header" class="sticky top-0 z-50 transition-all duration-300 bg-brand-creamLight/95 backdrop-blur-md border-b border-brand-creamDark/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Logo Branding -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 rounded-full border border-brand-gold/60 flex items-center justify-center p-1 bg-white shadow-sm group-hover:border-brand-maroon transition-colors">
+          <!-- Monogram VW SVG -->
+          <svg viewBox="0 0 100 100" class="w-full h-full text-brand-maroon">
+            <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2"/>
+            <circle cx="50" cy="50" r="42" fill="none" stroke="#C5A880" stroke-width="1"/>
+            <path d="M 28 35 L 38 68 L 48 40 L 58 68 L 68 35" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 50 18 Q 50 25 54 28 Q 50 31 50 38 Q 50 31 46 28 Q 50 25 50 18" fill="#C5A880"/>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-serif text-lg font-bold tracking-wider text-brand-charcoal uppercase leading-tight">
+            VANES
+          </span>
+          <span class="block text-[10px] tracking-[0.25em] text-brand-goldDark uppercase font-medium">
+            Wedding Organizer
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-brand-charcoal/80">
+        <a href="#hero" class="nav-link text-brand-maroon font-semibold transition-colors">Beranda</a>
+        <a href="#tentang-kami" class="nav-link hover:text-brand-maroon transition-colors">Tentang Kami</a>
+        <a href="#paket" class="nav-link hover:text-brand-maroon transition-colors">Pilihan Paket</a>
+        <a href="#mengapa-kami" class="nav-link hover:text-brand-maroon transition-colors">Kenapa Vanes?</a>
+        <a href="#layanan" class="nav-link hover:text-brand-maroon transition-colors">Keunggulan</a>
+        <a href="#portfolio" class="nav-link hover:text-brand-maroon transition-colors">Portfolio</a>
+        <a href="#testimoni" class="nav-link hover:text-brand-maroon transition-colors">Testimoni</a>
+        <a href="#kontak" class="nav-link hover:text-brand-maroon transition-colors">Kontak</a>
+      </nav>
+
+      <!-- Right Header Actions -->
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="https://wa.me/6281234567890?text=Halo%20Vanes%20Wedding%20Organizer,%20saya%20ingin%20konsultasi%20paket%20pernikahan" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs font-semibold uppercase tracking-wider transition-all duration-300 shadow-sm hover:shadow-md transform hover:-translate-y-0.5">
+          <i class="fab fa-whatsapp text-sm"></i>
+          <span>Konsultasi Gratis</span>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-brand-charcoal hover:text-brand-maroon focus:outline-none" aria-label="Buka Menu">
+        <i class="fas fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-cream border-b border-brand-creamDark px-6 py-6 transition-all duration-300">
+      <div class="flex flex-col space-y-4 text-sm font-medium">
+        <a href="#hero" class="mobile-nav-link text-brand-maroon font-semibold py-1">Beranda</a>
+        <a href="#tentang-kami" class="mobile-nav-link hover:text-brand-maroon py-1">Tentang Kami</a>
+        <a href="#paket" class="mobile-nav-link hover:text-brand-maroon py-1">Pilihan Paket</a>
+        <a href="#mengapa-kami" class="mobile-nav-link hover:text-brand-maroon py-1">Kenapa Vanes?</a>
+        <a href="#layanan" class="mobile-nav-link hover:text-brand-maroon py-1">Keunggulan</a>
+        <a href="#portfolio" class="mobile-nav-link hover:text-brand-maroon py-1">Portfolio</a>
+        <a href="#testimoni" class="mobile-nav-link hover:text-brand-maroon py-1">Testimoni</a>
+        <a href="#kontak" class="mobile-nav-link hover:text-brand-maroon py-1">Kontak</a>
+        <div class="pt-4 border-t border-brand-creamDark">
+          <a href="https://wa.me/6281234567890?text=Halo%20Vanes%20Wedding%20Organizer,%20saya%20ingin%20konsultasi%20paket%20pernikahan" target="_blank" class="flex items-center justify-center gap-2 w-full py-3 rounded-full bg-brand-maroon text-white text-xs font-semibold uppercase tracking-wider">
+            <i class="fab fa-whatsapp"></i>
+            <span>Konsultasi Gratis via WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1: HERO SECTION -->
+  <section id="hero" class="relative pt-12 pb-20 md:pt-16 md:pb-28 overflow-hidden bg-gradient-to-b from-brand-creamLight via-brand-cream to-brand-creamLight">
+    <!-- Subtle background watermarks -->
+    <div class="absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#7E2432_1px,transparent_1px)] [background-size:24px_24px]"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Hero Left Column: Headline & CTA -->
+        <div class="lg:col-span-7 space-y-6 text-left">
+          
+          <!-- Category badge -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brand-creamDark/80 border border-brand-gold/40 text-brand-maroon text-xs font-semibold tracking-wider uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-brand-maroon"></span>
+            Wedding Organizer & Planner
+          </div>
+
+          <!-- Main Headline -->
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-brand-charcoal leading-[1.15] tracking-tight">
+            Wujudkan <br class="hidden sm:inline">
+            <span class="text-brand-maroon italic">Pernikahan Impian</span> <br>
+            Bersama Vanes Wedding Organizer
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="text-base sm:text-lg text-brand-muted max-w-xl font-normal leading-relaxed">
+            Menghadirkan layanan wedding planning & organizing all-in-one yang profesional, transparan, dan penuh dedikasi. Kami memastikan setiap detik momen sakral Anda berjalan khidmat, elegan, dan tanpa rasa cemas.
+          </p>
+
+          <!-- Buttons & CTA Group -->
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a href="https://wa.me/6281234567890?text=Halo%20Vanes%20WO,%20saya%20ingin%20jadwalkan%20konsultasi%20gratis" target="_blank" class="px-7 py-3.5 rounded-full bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs sm:text-sm font-semibold tracking-wider uppercase transition-all duration-300 shadow-md hover:shadow-xl transform hover:-translate-y-0.5 inline-flex items-center gap-2">
+              <i class="fab fa-whatsapp text-base"></i>
+              <span>Konsultasi Sekarang</span>
+            </a>
+            
+            <a href="#paket" class="px-7 py-3.5 rounded-full border border-brand-charcoal/30 hover:border-brand-maroon hover:text-brand-maroon text-brand-charcoal text-xs sm:text-sm font-semibold tracking-wider uppercase transition-all duration-300 bg-white/60 hover:bg-white inline-flex items-center gap-2">
+              <span>Lihat Paket</span>
+              <i class="fas fa-arrow-down text-xs"></i>
+            </a>
+          </div>
+
+          <!-- Quick Trust Metrics -->
+          <div class="pt-6 border-t border-brand-creamDark flex flex-wrap items-center gap-8 text-xs text-brand-muted font-medium">
+            <div class="flex items-center gap-2">
+              <i class="fas fa-heart text-brand-maroon text-sm"></i>
+              <span><strong>500+</strong> Pasangan Bahagia</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-award text-brand-gold text-sm"></i>
+              <span><strong>8+ Tahun</strong> Pengalaman</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-shield-alt text-brand-forest text-sm"></i>
+              <span><strong>100%</strong> Transparan Tanpa Hidden Fee</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Big Ornate Floral Crest Emblem -->
+        <div class="lg:col-span-5 flex justify-center items-center">
+          <div class="relative w-72 h-72 sm:w-88 sm:h-88 md:w-96 md:h-96 flex items-center justify-center">
+            
+            <!-- Glow background circle -->
+            <div class="absolute inset-4 rounded-full bg-gradient-to-tr from-brand-goldLight/50 via-white to-brand-creamDark/60 blur-xl opacity-70"></div>
+            
+            <!-- Ornate Outer Frame Ring -->
+            <div class="relative w-full h-full rounded-full border border-brand-gold/40 p-4 flex items-center justify-center bg-white/70 backdrop-blur-sm shadow-xl">
+              
+              <!-- SVG Crest Laurel Wreath Monogram -->
+              <div class="w-full h-full relative flex items-center justify-center">
+                <svg viewBox="0 0 300 300" class="w-full h-full">
+                  <defs>
+                    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#C5A880"/>
+                      <stop offset="50%" stop-color="#8B693A"/>
+                      <stop offset="100%" stop-color="#D4AF37"/>
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Outer decorative dotted circle -->
+                  <circle cx="150" cy="150" r="138" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-dasharray="3 3"/>
+                  <circle cx="150" cy="150" r="130" fill="none" stroke="#C5A880" stroke-width="0.8" opacity="0.6"/>
+                  
+                  <!-- Laurel Wreath Left -->
+                  <g fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round">
+                    <path d="M 150 260 C 90 260 40 210 40 150 C 40 100 80 50 145 42"/>
+                    <!-- Leaves Left -->
+                    <path d="M 60 210 Q 40 200 48 185 Q 65 195 60 210" fill="#EAD9C3" stroke="url(#goldGrad)" stroke-width="1.2"/>
+                    <path d="M 46 170 Q 25 155 38 140 Q 52 153 46 170" fill="#EAD9C3" stroke="url(#goldGrad)" stroke-width="1.2"/>
+                    <path d="M 45 130 Q 30 110 45 95 Q 60 110 45 130" fill="#EAD9C3" stroke="url(#goldGrad)" stroke-width="1.2"/>
+                    <path d="M 60 90 Q 50 68 70 58 Q 80 78 60 90" fill="#EAD9C3" stroke="url(#goldGrad)" stroke-width="1.2"/>
+                    <path d="M 95 60 Q 90 40 112 36 Q 118 55 95 60" fill="#EAD9C3" stroke="url(#goldGrad)" stroke-width="1.2"/>
+                  </g>
+
+                  <!-- Laurel Wreath Right -->
+                  <g fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round">
+                    <path d="M 150 260 C 210 260 260 210 260 150 C 260 100 220 50 155 42"/>
+                    <!-- Leaves Right -->
+                    <path d="M 240 210 Q 260 200 252 185 Q 235 195 240 210" fill="#EAD9C3" stroke="url(#goldGrad)" stroke-width="1.2"/>
+                    <path d="M 254 170 Q 275 155 262 140 Q 248 153 254 170" fill="#EAD9C3" stroke="url(#goldGrad)" stroke-width="1.2"/>
+                    <path d="M 255 130 Q 270 110 255 95 Q 240 110 255 130" fill="#EAD9C3" stroke="url(#goldGrad)" stroke-width="1.2"/>
+                    <path d="M 240 90 Q 250 68 230 58 Q 220 78 240 90" fill="#EAD9C3" stroke="url(#goldGrad)" stroke-width="1.2"/>
+                    <path d="M 205 60 Q 210 40 188 36 Q 182 55 205 60" fill="#EAD9C3" stroke="url(#goldGrad)" stroke-width="1.2"/>
+                  </g>
+
+                  <!-- Top Star Ornament -->
+                  <polygon points="150,22 153,30 162,31 155,36 157,45 150,40 143,45 145,36 138,31 147,30" fill="url(#goldGrad)"/>
+
+                  <!-- Center Monogram VW -->
+                  <text x="150" y="142" font-family="'Playfair Display', serif" font-size="48" font-weight="700" fill="#7E2432" text-anchor="middle" letter-spacing="4">
+                    VW
+                  </text>
+
+                  <!-- Ribbon / Center Divider -->
+                  <path d="M 85 160 L 215 160" stroke="#C5A880" stroke-width="1.2"/>
+                  <circle cx="150" cy="160" r="3" fill="#7E2432"/>
+
+                  <!-- Brand Name Underneath -->
+                  <text x="150" y="188" font-family="'Playfair Display', serif" font-size="24" font-weight="700" fill="#1F1A18" text-anchor="middle" letter-spacing="6">
+                    VANES
+                  </text>
+                  <text x="150" y="208" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="#8B693A" text-anchor="middle" letter-spacing="5">
+                    WEDDING ORGANIZER
+                  </text>
+                  <text x="150" y="222" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="11" fill="#665F59" text-anchor="middle">
+                    Est. 2016 • Luxury & Excellence
+                  </text>
+                </svg>
+              </div>
+
+              <!-- Floating aesthetic badge on bottom right -->
+              <div class="absolute -bottom-3 -right-3 bg-white py-2 px-4 rounded-xl shadow-lg border border-brand-gold/40 flex items-center gap-2">
+                <i class="fas fa-certificate text-brand-gold text-lg"></i>
+                <div class="text-left">
+                  <div class="text-[9px] uppercase tracking-wider text-brand-muted font-bold">Terakreditasi</div>
+                  <div class="text-xs font-bold text-brand-maroon">Top Wedding Planner</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: TENTANG KAMI (ABOUT US) -->
+  <section id="tentang-kami" class="py-16 md:py-24 bg-brand-cream border-t border-b border-brand-creamDark/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left: Text content -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-creamDark border border-brand-gold/30 text-brand-maroon text-xs font-semibold tracking-wider uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-brand-maroon"></span>
+            Tentang Kami
+          </div>
+
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-charcoal leading-tight">
+            Mewujudkan Hari Bahagia dengan Ketulusan dan Profesionalisme
+          </h2>
+
+          <div class="space-y-4 text-brand-muted text-sm sm:text-base leading-relaxed">
+            <p>
+              <strong>Vanes Wedding Organizer</strong> didirikan berlandaskan komitmen tulus untuk meringankan beban calon mempelai dan keluarga dalam merencanakan hari paling bersejarah dalam hidup. Kami paham bahwa pernikahan bukan sekadar pesta, melainkan pengikatan janji suci dan penyatuan dua keluarga besar.
+            </p>
+            <p>
+              Dengan pengalaman lebih dari 8 tahun menangani ratusan perayaan pernikahan bernuansa Tradisional Adat (Jawa, Sunda, Minang, Batak) hingga Konsep Modern Internasional & Intimate Outdoor, tim kami siap mengawal setiap tahapan dengan sistematis, transparan, dan penuh kehangatan.
+            </p>
+          </div>
+
+          <!-- Feature check list -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs sm:text-sm font-medium text-brand-charcoal">
+            <div class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-brand-maroon"></i>
+              <span>Perencanaan Terstruktur & Terjadwal</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-brand-maroon"></i>
+              <span>Konsultasi Konsep Tanpa Batas</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-brand-maroon"></i>
+              <span>Kurasi Vendor Terpercaya & Teruji</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-brand-maroon"></i>
+              <span>Liaison Khusus Pengantin & Keluarga</span>
+            </div>
+          </div>
+
+          <div class="pt-4 flex flex-wrap gap-4">
+            <a href="https://wa.me/6281234567890?text=Halo%20Vanes%20WO,%20saya%20ingin%20tahu%20profil%20lengkap%20tim%20Vanes" target="_blank" class="px-6 py-3 rounded-full bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs font-semibold tracking-wider uppercase transition-all shadow-sm">
+              Hubungi Tim Kami
+            </a>
+            <a href="#paket" class="px-6 py-3 rounded-full border border-brand-charcoal/30 text-brand-charcoal hover:border-brand-maroon hover:text-brand-maroon text-xs font-semibold tracking-wider uppercase transition-all bg-white/70">
+              Jelajahi Paket
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Indonesian Couple Photo in Traditional/Modern Burgundy Attire -->
+        <div class="lg:col-span-6 flex justify-center">
+          <div class="relative max-w-md w-full">
+            <!-- Decorative border shadow -->
+            <div class="absolute -inset-3 rounded-2xl bg-gradient-to-r from-brand-gold/30 via-brand-creamDark to-brand-maroon/20 -rotate-1 transform"></div>
+            
+            <div class="relative rounded-xl overflow-hidden shadow-2xl border-2 border-white bg-white">
+              <!-- High-res Indonesian Wedding Couple Photo -->
+              <img 
+                src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=80" 
+                alt="Pengantin Vanes Wedding Organizer Busana Adat Mewah" 
+                class="w-full h-[460px] object-cover object-center transform hover:scale-105 transition-transform duration-700"
+              />
+              
+              <!-- Subtle gradient overlay at bottom -->
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+              
+              <!-- Overlay badge at bottom -->
+              <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md p-4 rounded-lg shadow-lg border border-brand-gold/30 flex items-center justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-brand-charcoal text-sm">The Wedding of Maya & Aditya</h4>
+                  <p class="text-[11px] text-brand-muted">Adat Tradisional & Modern Reception • Luxury Ballroom</p>
+                </div>
+                <span class="inline-flex items-center gap-1 text-[11px] font-bold text-brand-maroon bg-brand-maroon/10 px-2.5 py-1 rounded-full">
+                  <i class="fas fa-star text-brand-gold text-[10px]"></i> 5.0 Rating
+                </span>
+              </div>
+            </div>
+
+            <!-- Floating mini badge -->
+            <div class="absolute -top-4 -left-4 bg-brand-maroon text-white p-3 rounded-xl shadow-xl flex items-center gap-2 text-xs font-bold">
+              <i class="fas fa-heart text-white"></i>
+              <span>Dedikasi Penuh</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: PAKET WEDDING ORGANIZER (3 DETAILED PRODUCT CARDS) -->
+  <section id="paket" class="py-16 md:py-24 bg-brand-creamLight">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brand-creamDark border border-brand-gold/40 text-brand-maroon text-xs font-semibold tracking-wider uppercase">
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-maroon"></span>
+          Pilihan Paket Wedding
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-charcoal">
+          Pilihan Paket Pernikahan Terbaik
+        </h2>
+        <p class="text-sm sm:text-base text-brand-muted">
+          Dirancang fleksibel untuk mengakomodasi kebutuhan intimate wedding, pernikahan adat megah, hingga resepsi grand ballroom dengan transparansi budget 100%.
+        </p>
+
+        <!-- Category Filter Tabs -->
+        <div class="pt-6 flex flex-wrap justify-center gap-2" id="package-tabs">
+          <button class="filter-tab active px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all bg-brand-maroon text-white shadow-sm" data-category="all">
+            Semua Paket
+          </button>
+          <button class="filter-tab px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all bg-white border border-brand-creamDark text-brand-charcoal hover:border-brand-maroon" data-category="intimate">
+            Intimate Wedding
+          </button>
+          <button class="filter-tab px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all bg-white border border-brand-creamDark text-brand-charcoal hover:border-brand-maroon" data-category="ballroom">
+            Grand Ballroom
+          </button>
+          <button class="filter-tab px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all bg-white border border-brand-creamDark text-brand-charcoal hover:border-brand-maroon" data-category="tradisional">
+            Pernikahan Adat
+          </button>
+        </div>
+      </div>
+
+      <!-- Packages List (Vertical Stack of 3 Rich Cards matching the screenshot) -->
+      <div class="space-y-12">
+        
+        <!-- CARD 1: INTIMATE WEDDING PACKAGE -->
+        <div class="package-card bg-white rounded-2xl border border-brand-creamDark/80 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden" data-category="intimate">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8">
+            
+            <!-- Left: Main Image + Thumbnail Strip -->
+            <div class="lg:col-span-5 space-y-3">
+              <div class="relative rounded-xl overflow-hidden h-72 sm:h-80 shadow-inner group">
+                <img 
+                  id="img-pkg-1"
+                  src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" 
+                  alt="Paket Intimate Wedding" 
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 left-3 bg-brand-maroon text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                  100 - 250 Tamu Undangan
+                </span>
+              </div>
+              
+              <!-- Thumbnails -->
+              <div class="grid grid-cols-3 gap-2">
+                <img 
+                  src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=300&q=80" 
+                  onclick="changePkgImage('img-pkg-1', this.src)"
+                  class="h-16 w-full object-cover rounded-lg border-2 border-brand-maroon cursor-pointer hover:opacity-90 transition-opacity" 
+                  alt="Thumb 1"
+                />
+                <img 
+                  src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=300&q=80" 
+                  onclick="changePkgImage('img-pkg-1', this.src)"
+                  class="h-16 w-full object-cover rounded-lg border border-brand-creamDark cursor-pointer hover:opacity-90 transition-opacity" 
+                  alt="Thumb 2"
+                />
+                <img 
+                  src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=300&q=80" 
+                  onclick="changePkgImage('img-pkg-1', this.src)"
+                  class="h-16 w-full object-cover rounded-lg border border-brand-creamDark cursor-pointer hover:opacity-90 transition-opacity" 
+                  alt="Thumb 3"
+                />
+              </div>
+            </div>
+
+            <!-- Right: Details, Price Box & Inclusions -->
+            <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <h3 class="font-serif text-2xl sm:text-3xl font-bold text-brand-charcoal">
+                    Paket Intimate & Garden Wedding
+                  </h3>
+                  <span class="text-xs font-semibold text-brand-maroon bg-brand-maroon/10 px-3 py-1 rounded-full">
+                    Sangat Diminati
+                  </span>
+                </div>
+                
+                <p class="text-xs sm:text-sm text-brand-muted mb-4">
+                  Dirancang khusus bagi pasangan yang menginginkan suasana pernikahan hangat, akrab, dan estetik bersama keluarga dan sahabat terdekat.
+                </p>
+
+                <!-- Highlight Price Box (Blush tone from screenshot) -->
+                <div class="bg-brand-cream p-4 rounded-xl border border-brand-creamDark mb-6 flex flex-wrap items-baseline justify-between gap-4">
+                  <div>
+                    <span class="block text-[11px] font-semibold text-brand-muted uppercase tracking-wider">Investasi Mulai Dari</span>
+                    <div class="flex items-baseline gap-2">
+                      <span class="font-serif text-2xl sm:text-3xl font-bold text-brand-maroon">Rp 48.000.000</span>
+                      <span class="text-xs text-brand-muted">/ Nett All-In</span>
+                    </div>
+                  </div>
+                  <div class="text-right text-[11px] text-brand-forest font-semibold">
+                    <i class="fas fa-check-circle"></i> Termasuk 6 Kru WO Hari H
+                  </div>
+                </div>
+
+                <!-- Inclusion Bullet List -->
+                <div class="space-y-2 text-xs sm:text-sm text-brand-charcoal">
+                  <h4 class="font-bold text-xs uppercase tracking-wider text-brand-muted">Termasuk Dalam Paket:</h4>
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Full WO on The Day:</strong> 6 Personil profesional & HT crew</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Dekorasi Intimate:</strong> Pelaminan 6m, lorong & centerpiece</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Rias & Busana:</strong> Pengantin Akad/Resepsi & 2 Ibu</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Dokumentasi:</strong> 1 Fotografer, 1 Videografer, Teaser 1 Min</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Entertainment:</strong> MC Profesional & Acoustic Trio</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Technical Meeting:</strong> 2x Koordinasi vendor & gladi resik</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Action buttons -->
+              <div class="pt-4 border-t border-brand-creamDark flex flex-wrap items-center gap-3">
+                <button onclick="openBookingModal('Paket Intimate & Garden Wedding', 'Rp 48.000.000')" class="px-6 py-2.5 rounded-full bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-sm">
+                  Pilih Paket Ini
+                </button>
+                <a href="https://wa.me/6281234567890?text=Halo%20Vanes%20WO,%20boleh%20minta%20PDF%20pricelist%20Paket%20Intimate%20Garden?" target="_blank" class="px-5 py-2.5 rounded-full border border-brand-creamDark text-brand-charcoal hover:border-brand-maroon hover:text-brand-maroon text-xs font-semibold uppercase tracking-wider transition-all bg-brand-cream">
+                  <i class="fab fa-whatsapp mr-1 text-green-600"></i> Tanya Via WA
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- CARD 2: GOLD / MODERN ELEGANCE PACKAGE -->
+        <div class="package-card bg-white rounded-2xl border-2 border-brand-gold/40 shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden relative" data-category="ballroom">
+          
+          <!-- Top badge "Best Seller" -->
+          <div class="absolute top-0 right-8 bg-brand-maroon text-white text-[10px] font-bold uppercase tracking-wider px-4 py-1 rounded-b-lg shadow">
+            ⭐ Most Recommended
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8">
+            
+            <!-- Left: Main Image + Thumbnail Strip -->
+            <div class="lg:col-span-5 space-y-3">
+              <div class="relative rounded-xl overflow-hidden h-72 sm:h-80 shadow-inner group">
+                <img 
+                  id="img-pkg-2"
+                  src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" 
+                  alt="Paket Gold Ballroom Wedding" 
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 left-3 bg-brand-maroon text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                  400 - 600 Tamu Undangan
+                </span>
+              </div>
+              
+              <!-- Thumbnails -->
+              <div class="grid grid-cols-3 gap-2">
+                <img 
+                  src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=300&q=80" 
+                  onclick="changePkgImage('img-pkg-2', this.src)"
+                  class="h-16 w-full object-cover rounded-lg border-2 border-brand-maroon cursor-pointer hover:opacity-90 transition-opacity" 
+                  alt="Thumb 1"
+                />
+                <img 
+                  src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=300&q=80" 
+                  onclick="changePkgImage('img-pkg-2', this.src)"
+                  class="h-16 w-full object-cover rounded-lg border border-brand-creamDark cursor-pointer hover:opacity-90 transition-opacity" 
+                  alt="Thumb 2"
+                />
+                <img 
+                  src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=300&q=80" 
+                  onclick="changePkgImage('img-pkg-2', this.src)"
+                  class="h-16 w-full object-cover rounded-lg border border-brand-creamDark cursor-pointer hover:opacity-90 transition-opacity" 
+                  alt="Thumb 3"
+                />
+              </div>
+            </div>
+
+            <!-- Right: Details, Price Box & Inclusions -->
+            <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <h3 class="font-serif text-2xl sm:text-3xl font-bold text-brand-charcoal">
+                    Paket Gold Modern Ballroom
+                  </h3>
+                  <span class="text-xs font-semibold text-brand-goldDark bg-brand-goldLight/40 px-3 py-1 rounded-full">
+                    Paling Favorit
+                  </span>
+                </div>
+                
+                <p class="text-xs sm:text-sm text-brand-muted mb-4">
+                  Solusi ideal untuk pesta megah di hotel maupun ballroom convention. Mengombinasikan kemewahan dekorasi, jamuan berkelas, serta alur acara yang terkoordinasi sempurna.
+                </p>
+
+                <!-- Highlight Price Box -->
+                <div class="bg-brand-cream p-4 rounded-xl border border-brand-creamDark mb-6 flex flex-wrap items-baseline justify-between gap-4">
+                  <div>
+                    <span class="block text-[11px] font-semibold text-brand-muted uppercase tracking-wider">Investasi Mulai Dari</span>
+                    <div class="flex items-baseline gap-2">
+                      <span class="font-serif text-2xl sm:text-3xl font-bold text-brand-maroon">Rp 95.000.000</span>
+                      <span class="text-xs text-brand-muted">/ Nett All-In</span>
+                    </div>
+                  </div>
+                  <div class="text-right text-[11px] text-brand-forest font-semibold">
+                    <i class="fas fa-check-circle"></i> Termasuk 8 - 10 Kru WO Hari H
+                  </div>
+                </div>
+
+                <!-- Inclusion Bullet List -->
+                <div class="space-y-2 text-xs sm:text-sm text-brand-charcoal">
+                  <h4 class="font-bold text-xs uppercase tracking-wider text-brand-muted">Termasuk Dalam Paket:</h4>
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Full Wedding Planner:</strong> Pendampingan intensif dari H-6 bulan</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Dekorasi Ballroom:</strong> Pelaminan 12-16m 3D Modern, Gazebo Masuk</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Rias & Busana Lengkap:</strong> Pengantin, 4 Orang Tua, 4 Pagar Ayu</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Dokumentasi Lengkap:</strong> 2 Foto, 2 Video, Album Kolase Mewah & Teaser IG</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Full Band & Sound:</strong> 7 Piece Band Akustik & Sound System 5000 Watt</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Bonus Spesial:</strong> Free Efek Dry Ice + Confetti Saat Masuk Pelaminan</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Action buttons -->
+              <div class="pt-4 border-t border-brand-creamDark flex flex-wrap items-center gap-3">
+                <button onclick="openBookingModal('Paket Gold Modern Ballroom', 'Rp 95.000.000')" class="px-6 py-2.5 rounded-full bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-sm">
+                  Pilih Paket Ini
+                </button>
+                <a href="https://wa.me/6281234567890?text=Halo%20Vanes%20WO,%20saya%20tertarik%20dengan%20Paket%20Gold%20Ballroom" target="_blank" class="px-5 py-2.5 rounded-full border border-brand-creamDark text-brand-charcoal hover:border-brand-maroon hover:text-brand-maroon text-xs font-semibold uppercase tracking-wider transition-all bg-brand-cream">
+                  <i class="fab fa-whatsapp mr-1 text-green-600"></i> Tanya Via WA
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- CARD 3: PLATINUM / ROYAL GRAND BALLROOM PACKAGE -->
+        <div class="package-card bg-white rounded-2xl border border-brand-creamDark/80 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden" data-category="ballroom">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8">
+            
+            <!-- Left: Main Image + Thumbnail Strip -->
+            <div class="lg:col-span-5 space-y-3">
+              <div class="relative rounded-xl overflow-hidden h-72 sm:h-80 shadow-inner group">
+                <img 
+                  id="img-pkg-3"
+                  src="https://images.unsplash.com/photo-1545232979-8bf68ee9b1af?auto=format&fit=crop&w=900&q=80" 
+                  alt="Paket Platinum Royal Ballroom" 
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 left-3 bg-brand-charcoal text-brand-gold text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                  800 - 1.500+ Tamu Undangan
+                </span>
+              </div>
+              
+              <!-- Thumbnails -->
+              <div class="grid grid-cols-3 gap-2">
+                <img 
+                  src="https://images.unsplash.com/photo-1545232979-8bf68ee9b1af?auto=format&fit=crop&w=300&q=80" 
+                  onclick="changePkgImage('img-pkg-3', this.src)"
+                  class="h-16 w-full object-cover rounded-lg border-2 border-brand-maroon cursor-pointer hover:opacity-90 transition-opacity" 
+                  alt="Thumb 1"
+                />
+                <img 
+                  src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=300&q=80" 
+                  onclick="changePkgImage('img-pkg-3', this.src)"
+                  class="h-16 w-full object-cover rounded-lg border border-brand-creamDark cursor-pointer hover:opacity-90 transition-opacity" 
+                  alt="Thumb 2"
+                />
+                <img 
+                  src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=300&q=80" 
+                  onclick="changePkgImage('img-pkg-3', this.src)"
+                  class="h-16 w-full object-cover rounded-lg border border-brand-creamDark cursor-pointer hover:opacity-90 transition-opacity" 
+                  alt="Thumb 3"
+                />
+              </div>
+            </div>
+
+            <!-- Right: Details, Price Box & Inclusions -->
+            <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <h3 class="font-serif text-2xl sm:text-3xl font-bold text-brand-charcoal">
+                    Paket Platinum Royal Grand Ballroom
+                  </h3>
+                  <span class="text-xs font-semibold text-purple-900 bg-purple-100 px-3 py-1 rounded-full">
+                    Kemewahan Tertinggi
+                  </span>
+                </div>
+                
+                <p class="text-xs sm:text-sm text-brand-muted mb-4">
+                  Standar eksklusif tanpa kompromi untuk pernikahan megah berkapasitas besar. Dilengkapi tim VIP liaison khusus pejabat & tamu kehormatan serta penanganan rundown kelas satu.
+                </p>
+
+                <!-- Highlight Price Box -->
+                <div class="bg-brand-cream p-4 rounded-xl border border-brand-creamDark mb-6 flex flex-wrap items-baseline justify-between gap-4">
+                  <div>
+                    <span class="block text-[11px] font-semibold text-brand-muted uppercase tracking-wider">Investasi Mulai Dari</span>
+                    <div class="flex items-baseline gap-2">
+                      <span class="font-serif text-2xl sm:text-3xl font-bold text-brand-maroon">Rp 185.000.000</span>
+                      <span class="text-xs text-brand-muted">/ Nett All-In</span>
+                    </div>
+                  </div>
+                  <div class="text-right text-[11px] text-brand-forest font-semibold">
+                    <i class="fas fa-check-circle"></i> Termasuk 12 - 15 Kru Dedicated
+                  </div>
+                </div>
+
+                <!-- Inclusion Bullet List -->
+                <div class="space-y-2 text-xs sm:text-sm text-brand-charcoal">
+                  <h4 class="font-bold text-xs uppercase tracking-wider text-brand-muted">Termasuk Dalam Paket:</h4>
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Executive Wedding Director:</strong> Pendampingan VVIP & protokoler</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Royal Decor:</strong> Pelaminan 20+ Meter Custom 3D & Tunnel Bunga Segar</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Cinematic 4K Liputan:</strong> 3 Kamera, Drone Aerial, Teaser Same Day Edit</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Mini Chamber / Orchestra:</strong> Musik megah & 2 Top Professional MC</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>Photobooth 360 Unlimited:</strong> 3 Jam layanan photobooth instan</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fas fa-check text-brand-maroon mt-1"></i>
+                      <span><strong>VIP Hospitality Service:</strong> Pendamping khusus keluarga inti & tamu VVIP</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Action buttons -->
+              <div class="pt-4 border-t border-brand-creamDark flex flex-wrap items-center gap-3">
+                <button onclick="openBookingModal('Paket Platinum Royal Grand Ballroom', 'Rp 185.000.000')" class="px-6 py-2.5 rounded-full bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-sm">
+                  Pilih Paket Ini
+                </button>
+                <a href="https://wa.me/6281234567890?text=Halo%20Vanes%20WO,%20saya%20ingin%20jadwalkan%20diskusi%20Paket%20Platinum" target="_blank" class="px-5 py-2.5 rounded-full border border-brand-creamDark text-brand-charcoal hover:border-brand-maroon hover:text-brand-maroon text-xs font-semibold uppercase tracking-wider transition-all bg-brand-cream">
+                  <i class="fab fa-whatsapp mr-1 text-green-600"></i> Tanya Via WA
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 4: MENGAPA MEMILIH KAMI (WHY CHOOSE US) -->
+  <section id="mengapa-kami" class="py-16 md:py-24 bg-brand-cream border-t border-b border-brand-creamDark/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left: Text content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-creamDark border border-brand-gold/40 text-brand-maroon text-xs font-semibold tracking-wider uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-brand-maroon"></span>
+            Mengapa Memilih Kami?
+          </div>
+
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-charcoal leading-tight">
+            Kenapa Ratusan Pengantin Mempercayakan Hari Bahagia Mereka Pada Vanes WO?
+          </h2>
+
+          <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+            Menyelenggarakan pernikahan sering kali menimbulkan rasa cemas dan kebingungan: mulai dari pemilihan vendor yang tepat, ketakutan biaya membengkak di luar rencana, hingga kekhawatiran acara tidak berjalan sesuai waktu. Vanes Wedding Organizer hadir dengan metode kerja teruji yang mengutamakan ketenangan Anda.
+          </p>
+
+          <!-- 4 Core Pillars -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+            <div class="p-4 bg-white rounded-xl border border-brand-creamDark shadow-sm">
+              <div class="w-10 h-10 rounded-lg bg-brand-maroon/10 text-brand-maroon flex items-center justify-center mb-3">
+                <i class="fas fa-file-invoice-dollar text-lg"></i>
+              </div>
+              <h4 class="font-serif font-bold text-brand-charcoal text-base mb-1">Transparansi Budget 100%</h4>
+              <p class="text-xs text-brand-muted">Tidak ada biaya tersembunyi. Setiap alokasi dana tertuang rapi dalam dokumen RAB terperinci yang disetujui bersama.</p>
+            </div>
+
+            <div class="p-4 bg-white rounded-xl border border-brand-creamDark shadow-sm">
+              <div class="w-10 h-10 rounded-lg bg-brand-maroon/10 text-brand-maroon flex items-center justify-center mb-3">
+                <i class="fas fa-user-shield text-lg"></i>
+              </div>
+              <h4 class="font-serif font-bold text-brand-charcoal text-base mb-1">1 Tim Hanya 1 Event / Hari</h4>
+              <p class="text-xs text-brand-muted">Kami tidak pernah membagi konsentrasi kru. Pada hari pernikahan Anda, seluruh fokus dan energi tim sepenuhnya didedikasikan untuk Anda.</p>
+            </div>
+
+            <div class="p-4 bg-white rounded-xl border border-brand-creamDark shadow-sm">
+              <div class="w-10 h-10 rounded-lg bg-brand-maroon/10 text-brand-maroon flex items-center justify-center mb-3">
+                <i class="fas fa-handshake text-lg"></i>
+              </div>
+              <h4 class="font-serif font-bold text-brand-charcoal text-base mb-1">Kurasi Vendor Terpercaya</h4>
+              <p class="text-xs text-brand-muted">Bekerja sama dengan ratusan vendor rekanan kredibel (MUA, catering, dekorasi, dokumentasi) yang sudah teruji standar mutunya.</p>
+            </div>
+
+            <div class="p-4 bg-white rounded-xl border border-brand-creamDark shadow-sm">
+              <div class="w-10 h-10 rounded-lg bg-brand-maroon/10 text-brand-maroon flex items-center justify-center mb-3">
+                <i class="fas fa-clock text-lg"></i>
+              </div>
+              <h4 class="font-serif font-bold text-brand-charcoal text-base mb-1">Rundown Presisi Menit ke Menit</h4>
+              <p class="text-xs text-brand-muted">Jadwal acara disusun matang dan fleksibel, memastikan prosesi berjalan khidmat tanpa rasa terburu-buru atau molor.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Decorative Seal Watermark / Crest Graphic -->
+        <div class="lg:col-span-5 flex justify-center items-center">
+          <div class="relative w-64 h-64 sm:w-80 sm:h-80 flex items-center justify-center">
+            <div class="absolute inset-0 rounded-full border-2 border-dashed border-brand-gold/60 animate-spin-slow"></div>
+            <div class="w-56 h-56 sm:w-72 sm:h-72 rounded-full bg-white shadow-xl border border-brand-gold/40 flex flex-col items-center justify-center p-6 text-center">
+              <i class="fas fa-crown text-brand-gold text-3xl mb-2"></i>
+              <h3 class="font-serif font-bold text-brand-maroon text-xl">Vanes Standard</h3>
+              <p class="text-[11px] text-brand-muted uppercase tracking-widest mt-1">Excellence in Every Detail</p>
+              <div class="w-12 h-0.5 bg-brand-gold my-3"></div>
+              <p class="text-xs text-brand-charcoal font-medium italic">"Hari bahagia Anda adalah amanah terhormat yang kami jaga sepenuh hati."</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: THE "VANES WAY" COMPARISON SECTION (Dark Emerald Box from screenshot) -->
+  <section class="py-16 md:py-24 bg-brand-creamLight">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left: Text description with yellow highlighter effect -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-creamDark border border-brand-gold/40 text-brand-maroon text-xs font-semibold tracking-wider uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-brand-maroon"></span>
+            Perbandingan Layanan
+          </div>
+
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal leading-tight">
+            Ketahui Standar Pelayanan Kami Sebelum Anda Memutuskan. <br>
+            <span class="hl-yellow">Pilih Ketenangan Pikiran</span> di Hari Istimewa Anda.
+          </h2>
+
+          <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+            Pernikahan adalah momen sekali seumur hidup. Selisih harga kecil pada WO yang tidak berpengalaman sering kali berujung pada rasa stres, vendor bermasalah, atau tamu yang kecewa. Lihat bagaimana <strong class="text-brand-charcoal">Vanes WAY</strong> memberikan jaminan kepuasan tanpa cela.
+          </p>
+
+          <div class="pt-2">
+            <a href="https://wa.me/6281234567890?text=Halo%20Vanes%20WO,%20saya%20ingin%20tahu%20lebih%20detail%20mengenai%20SOP%20dan%20Vanes%20Way" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-brand-maroon uppercase tracking-wider hover:underline">
+              <span>Konsultasikan Kebutuhan Anda</span>
+              <i class="fas fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: THE DARK EMERALD GREEN COMPARISON CARD ("Vanes WAY") -->
+        <div class="lg:col-span-7">
+          <div class="bg-brand-forest rounded-2xl shadow-2xl p-6 sm:p-8 text-white border border-brand-forestDark relative overflow-hidden">
+            
+            <!-- Header of comparison card -->
+            <div class="flex items-center justify-between pb-6 border-b border-white/20 mb-6">
+              <div>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold tracking-wide text-brand-goldLight">
+                  The Vanes WAY
+                </h3>
+                <p class="text-xs text-white/70">Standar Operasional Prosedur (SOP) Keunggulan Vanes WO</p>
+              </div>
+              <span class="text-xs font-bold bg-white/10 px-3 py-1 rounded-full text-brand-goldLight border border-white/20">
+                Komparasi Kualitas
+              </span>
+            </div>
+
+            <!-- Two-column comparison grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+              <!-- Column 1: Vanes Wedding Organizer (Green Highlighted Advantages) -->
+              <div class="bg-white/10 rounded-xl p-5 border border-brand-gold/40 space-y-4">
+                <div class="flex items-center gap-2 pb-2 border-b border-white/20">
+                  <div class="w-6 h-6 rounded-full bg-brand-gold text-brand-forest flex items-center justify-center text-xs font-bold">
+                    ✓
+                  </div>
+                  <h4 class="font-bold text-sm tracking-wide text-brand-goldLight uppercase">Vanes WO</h4>
+                </div>
+
+                <ul class="space-y-3 text-xs leading-relaxed">
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-check-circle text-brand-gold mt-0.5"></i>
+                    <span><strong>100% Transparansi Biaya:</strong> Tidak ada biaya mendadak di hari H.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-check-circle text-brand-gold mt-0.5"></i>
+                    <span><strong>1 Event per Tim:</strong> Seluruh kru fokus penuh pada 1 pengantin per hari.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-check-circle text-brand-gold mt-0.5"></i>
+                    <span><strong>Vendor Terkurasi:</strong> Rekanan grade A+ dengan kontrak kerja profesional.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-check-circle text-brand-gold mt-0.5"></i>
+                    <span><strong>Technical Meeting Intensif:</strong> Briefing mendalam bersama seluruh vendor & keluarga.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-check-circle text-brand-gold mt-0.5"></i>
+                    <span><strong>Dedicated Personal Liaison:</strong> LO pribadi untuk pengantin dan kedua orang tua.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Column 2: Other Wedding Organizers (Red/Warning Pitfalls) -->
+              <div class="bg-black/20 rounded-xl p-5 border border-white/10 space-y-4 text-white/70">
+                <div class="flex items-center gap-2 pb-2 border-b border-white/10">
+                  <div class="w-6 h-6 rounded-full bg-red-500/80 text-white flex items-center justify-center text-xs font-bold">
+                    ✕
+                  </div>
+                  <h4 class="font-bold text-sm tracking-wide text-white/90 uppercase">WO Biasa / Lainnya</h4>
+                </div>
+
+                <ul class="space-y-3 text-xs leading-relaxed">
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-times-circle text-red-400 mt-0.5"></i>
+                    <span>Sering muncul biaya tambahan tak terduga menjelang acara.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-times-circle text-red-400 mt-0.5"></i>
+                    <span>Menangani banyak event dalam 1 hari; tim terpecah & kurang fokus.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-times-circle text-red-400 mt-0.5"></i>
+                    <span>Vendor dipilih asal murah tanpa jaminan mutu dan ketepatan waktu.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-times-circle text-red-400 mt-0.5"></i>
+                    <span>Koordinasi dadakan tanpa technical meeting resmi bersama keluarga.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-times-circle text-red-400 mt-0.5"></i>
+                    <span>Pengantin dibiarkan bingung mengatur tamu VIP dan barang pribadi.</span>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
+
+            <!-- Footer note of card -->
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-[11px] text-white/80">
+              <span>* Standar operasional ini berlaku untuk seluruh paket Vanes WO.</span>
+              <span class="text-brand-goldLight font-bold">Kualitas Tanpa Kompromi</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: THREE FEATURE & STORYTELLING HIGHLIGHTS (With yellow text highlights) -->
+  <section id="layanan" class="py-16 md:py-24 bg-brand-cream border-t border-brand-creamDark/60 space-y-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+      
+      <!-- Feature 1: Pelaminan & Konsep Dekorasi -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Photo on Left -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden shadow-xl border border-brand-creamDark group">
+            <img 
+              src="https://images.unsplash.com/photo-1545232979-8bf68ee9b1af?auto=format&fit=crop&w=900&q=80" 
+              alt="Panggung Pelaminan Mewah" 
+              class="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-[11px] px-3 py-1 rounded-md">
+              Konsep Pelaminan & Dekorasi Tematik
+            </div>
+          </div>
+        </div>
+
+        <!-- Text on Right -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-creamDark text-brand-maroon text-xs font-semibold tracking-wider uppercase">
+            Tahap 01: Konseptualisasi
+          </div>
+          
+          <h3 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-brand-charcoal leading-snug">
+            Perencanaan Matang untuk <br class="hidden sm:inline">
+            <span class="hl-yellow">Hari Bahagia yang Berkesan</span>
+          </h3>
+
+          <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+            Setiap pernikahan dimulai dari sebuah mimpi. Tim perencana kami membantu Anda merancang konsep visual, tata ruang dekorasi, skema warna bunga, hingga alur pencahayaan yang merefleksikan karakter dan kisah cinta Anda berdua.
+          </p>
+
+          <ul class="space-y-2 text-xs sm:text-sm text-brand-charcoal font-medium">
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check text-brand-maroon"></i>
+              <span>Penyusunan Moodboard Visual & Layout 3D Panggung</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check text-brand-maroon"></i>
+              <span>Simulasi Budgeting Realistis Tanpa Pengeluaran Tak Terduga</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check text-brand-maroon"></i>
+              <span>Pemilihan Vendor Dekorasi Sesuai Selera Estetika Anda</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Feature 2: Pendampingan Penuh dari Awal hingga Hari H (Cincin & Mahar) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Photo on Left -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden shadow-xl border border-brand-creamDark group">
+            <img 
+              src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=900&q=80" 
+              alt="Cincin Pernikahan dan Bunga Mawar" 
+              class="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-[11px] px-3 py-1 rounded-md">
+              Manajemen Detail & Pendampingan Pribadi
+            </div>
+          </div>
+        </div>
+
+        <!-- Text on Right -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-creamDark text-brand-maroon text-xs font-semibold tracking-wider uppercase">
+            Tahap 02: Pendampingan Berkelanjutan
+          </div>
+          
+          <h3 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-brand-charcoal leading-snug">
+            Pendampingan Penuh dari <br class="hidden sm:inline">
+            <span class="hl-yellow">Awal Hingga Hari Bahagia Tiba</span>
+          </h3>
+
+          <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+            Anda tidak perlu pusing mengingat ratusan checklist persiapan. Wedding consultant pribadi kami akan mendampingi Anda di setiap janji temu: fitting busana, food tasting katering, pemilihan suvenir, hingga urusan administratif pernikahan.
+          </p>
+
+          <ul class="space-y-2 text-xs sm:text-sm text-brand-charcoal font-medium">
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check text-brand-maroon"></i>
+              <span>Pendampingan Food Tasting bersama Keluarga Inti</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check text-brand-maroon"></i>
+              <span>Jadwal Pengingat Fitting Busana & Perawatan Pra-Nikah</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check text-brand-maroon"></i>
+              <span>Grup Koordinasi Khusus untuk Pasangan & Wedding Planner</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Feature 3: Technical Meeting & Gladi Resik (Ruang Rapat) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Photo on Left -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden shadow-xl border border-brand-creamDark group">
+            <img 
+              src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80" 
+              alt="Technical Meeting Vendor dan Keluarga" 
+              class="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-[11px] px-3 py-1 rounded-md">
+              Technical Meeting & Sinkronisasi Vendor
+            </div>
+          </div>
+        </div>
+
+        <!-- Text on Right -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-creamDark text-brand-maroon text-xs font-semibold tracking-wider uppercase">
+            Tahap 03: Sinkronisasi & Gladi Resik
+          </div>
+          
+          <h3 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-brand-charcoal leading-snug">
+            Koordinasi Vendor & <br class="hidden sm:inline">
+            <span class="hl-yellow">Technical Meeting Profesional</span>
+          </h3>
+
+          <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+            Kunci dari kelancaran hari H adalah komunikasi yang solid antar semua pihak. Sebelum hari pernikahan, Vanes WO memimpin technical meeting komprehensif bersama seluruh vendor (venue, catering, MUA, photo/video, sound system) serta panitia keluarga.
+          </p>
+
+          <ul class="space-y-2 text-xs sm:text-sm text-brand-charcoal font-medium">
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check text-brand-maroon"></i>
+              <span>Penyusunan Buku Panduan Acara (Wedding Guide Book) Lengkap</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check text-brand-maroon"></i>
+              <span>Pengecekan Kesiapan Teknis, Kelistrikan & Alur Loading Vendor</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check text-brand-maroon"></i>
+              <span>Gladi Resik Prosesi Masuk, Sungkeman, dan Kirab Pengantin</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 7: PORTFOLIO ACARA KAMI (REAL WEDDING GALLERY) -->
+  <section id="portfolio" class="py-16 md:py-24 bg-brand-creamLight">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brand-creamDark border border-brand-gold/40 text-brand-maroon text-xs font-semibold tracking-wider uppercase">
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-maroon"></span>
+          Dokumentasi Nyata
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-charcoal">
+          Portfolio Acara Kami
+        </h2>
+        <p class="text-sm sm:text-base text-brand-muted">
+          Lihat cuplikan kebahagiaan para pasangan yang telah mempercayakan hari sakral mereka kepada tim Vanes Wedding Organizer.
+        </p>
+      </div>
+
+      <!-- 3 Showcase Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Portfolio Card 1 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-brand-creamDark shadow-sm hover:shadow-xl transition-all duration-300 group">
+          <div class="relative h-64 overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" 
+              alt="Pernikahan Sarah & Dimas" 
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-brand-maroon text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded">
+              Intimate Garden
+            </span>
+          </div>
+          <div class="p-5 space-y-2">
+            <h4 class="font-serif font-bold text-lg text-brand-charcoal">Sarah & Dimas</h4>
+            <p class="text-xs text-brand-muted">Pine Hill Garden, Bandung • 200 Undangan</p>
+            <p class="text-xs text-brand-charcoal/80 pt-2 border-t border-brand-creamDark">
+              Pernikahan intimate berkonsep rustic bohemian dengan tata lampu fairy lights yang hangat dan berkesan mendalam.
+            </p>
+          </div>
+        </div>
+
+        <!-- Portfolio Card 2 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-brand-creamDark shadow-sm hover:shadow-xl transition-all duration-300 group">
+          <div class="relative h-64 overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=700&q=80" 
+              alt="Pernikahan Anisa & Rizky" 
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-brand-goldDark text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded">
+              Modern Ballroom
+            </span>
+          </div>
+          <div class="p-5 space-y-2">
+            <h4 class="font-serif font-bold text-lg text-brand-charcoal">Anisa & Rizky</h4>
+            <p class="text-xs text-brand-muted">Grand Ballroom Hotel Mulia, Jakarta • 600 Undangan</p>
+            <p class="text-xs text-brand-charcoal/80 pt-2 border-t border-brand-creamDark">
+              Resepsi modern bernuansa champagne gold dengan panggung pelaminan megah serta orkestra akustik yang memukau.
+            </p>
+          </div>
+        </div>
+
+        <!-- Portfolio Card 3 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-brand-creamDark shadow-sm hover:shadow-xl transition-all duration-300 group">
+          <div class="relative h-64 overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=80" 
+              alt="Pernikahan Nadya & Farhan" 
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-brand-forest text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded">
+              Tradisional Jawa
+            </span>
+          </div>
+          <div class="p-5 space-y-2">
+            <h4 class="font-serif font-bold text-lg text-brand-charcoal">Nadya & Farhan</h4>
+            <p class="text-xs text-brand-muted">Plataran Dharmawangsa • 450 Undangan</p>
+            <p class="text-xs text-brand-charcoal/80 pt-2 border-t border-brand-creamDark">
+              Prosesi adat Jawa basahan yang sarat makna dan sakral, dilanjutkan dengan resepsi elegan berbalut kehangatan keluarga.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 8: TESTIMONIAL SECTION -->
+  <section id="testimoni" class="py-16 md:py-24 bg-brand-cream border-t border-b border-brand-creamDark/60">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      
+      <!-- Logo Crest Monogram Small -->
+      <div class="w-14 h-14 mx-auto rounded-full border border-brand-gold flex items-center justify-center p-2 mb-6 bg-white shadow-sm">
+        <svg viewBox="0 0 100 100" class="w-full h-full text-brand-maroon">
+          <circle cx="50" cy="50" r="44" fill="none" stroke="#C5A880" stroke-width="1.5"/>
+          <path d="M 30 38 L 40 68 L 50 45 L 60 68 L 70 38" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <!-- Testimonial Carousel Container -->
+      <div id="testimonial-slider" class="relative">
+        <div class="testimonial-slide active transition-opacity duration-500 space-y-6">
+          <div class="text-brand-gold text-lg space-x-1">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+
+          <blockquote class="font-serif text-lg sm:text-2xl text-brand-charcoal leading-relaxed italic max-w-2xl mx-auto">
+            "Memilih Vanes WO adalah keputusan terbaik yang kami ambil untuk pernikahan kami. Dari h-6 bulan semua jadwal tertata rapi, pada hari H kami sama sekali tidak merasa panik karena tim Vanes sangat sigap dan ramah mengawal setiap detail. Orang tua kami pun sangat puas!"
+          </blockquote>
+
+          <div class="pt-2">
+            <h5 class="font-bold text-sm text-brand-charcoal uppercase tracking-wider">Clarissa & Raditya</h5>
+            <p class="text-xs text-brand-muted">Pernikahan di The Ritz-Carlton Ballroom, Jakarta</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 9: CALL TO ACTION (CTA BANNER WITH PHOTO & WA FORM) -->
+  <section id="promo" class="relative py-20 bg-brand-charcoal text-white overflow-hidden">
+    <!-- Atmospheric background image with dark overlay -->
+    <div class="absolute inset-0 z-0">
+      <img 
+        src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=80" 
+        alt="Wedding Atmospheric Background" 
+        class="w-full h-full object-cover opacity-25 filter blur-xs"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal via-brand-charcoal/80 to-brand-charcoal/90"></div>
+    </div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-8">
+      
+      <div class="space-y-3">
+        <span class="inline-block px-4 py-1 rounded-full bg-brand-maroon text-white text-xs font-semibold uppercase tracking-widest">
+          Sesi Konsultasi Eksklusif
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
+          Siap Mewujudkan Pernikahan Impian Anda?
+        </h2>
+        <p class="text-sm sm:text-base text-gray-300 max-w-xl mx-auto">
+          Diskusikan konsep, tanggal rencana, dan estimasi anggaran Anda bersama tim wedding expert kami secara gratis tanpa komitmen.
+        </p>
+      </div>
+
+      <!-- Quick Consultation Form to WhatsApp -->
+      <form id="cta-form" onsubmit="handleCtaSubmit(event)" class="max-w-xl mx-auto bg-white/10 backdrop-blur-md p-4 sm:p-6 rounded-2xl border border-white/20 shadow-2xl space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left">
+          <div>
+            <label class="block text-[11px] font-semibold text-gray-300 uppercase mb-1">Nama Calon Pengantin</label>
+            <input type="text" id="cta-name" required placeholder="Contoh: Maya & Dimas" class="w-full px-3.5 py-2.5 rounded-lg bg-white/90 text-brand-charcoal text-xs focus:outline-none focus:ring-2 focus:ring-brand-gold">
+          </div>
+          <div>
+            <label class="block text-[11px] font-semibold text-gray-300 uppercase mb-1">No. WhatsApp</label>
+            <input type="tel" id="cta-phone" required placeholder="08xxxxxxxxxx" class="w-full px-3.5 py-2.5 rounded-lg bg-white/90 text-brand-charcoal text-xs focus:outline-none focus:ring-2 focus:ring-brand-gold">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left">
+          <div>
+            <label class="block text-[11px] font-semibold text-gray-300 uppercase mb-1">Rencana Tanggal / Bulan</label>
+            <input type="text" id="cta-date" placeholder="Contoh: Akhir Tahun 2026" class="w-full px-3.5 py-2.5 rounded-lg bg-white/90 text-brand-charcoal text-xs focus:outline-none focus:ring-2 focus:ring-brand-gold">
+          </div>
+          <div>
+            <label class="block text-[11px] font-semibold text-gray-300 uppercase mb-1">Perkiraan Jumlah Tamu</label>
+            <select id="cta-guests" class="w-full px-3.5 py-2.5 rounded-lg bg-white/90 text-brand-charcoal text-xs focus:outline-none focus:ring-2 focus:ring-brand-gold">
+              <option value="100 - 300 Tamu (Intimate)">100 - 300 Tamu (Intimate)</option>
+              <option value="400 - 700 Tamu (Medium Ballroom)">400 - 700 Tamu (Medium Ballroom)</option>
+              <option value="800 - 1.500+ Tamu (Grand Ballroom)">800 - 1.500+ Tamu (Grand Ballroom)</option>
+              <option value="Belum Ditentukan">Belum Ditentukan</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-maroon hover:bg-brand-maroonLight text-white font-bold text-xs uppercase tracking-wider transition-all duration-300 shadow-lg flex items-center justify-center gap-2">
+          <i class="fab fa-whatsapp text-base"></i>
+          <span>Hubungi Kami via WhatsApp Sekarang</span>
+        </button>
+      </form>
+
+      <!-- Two Highlight Info Cards Underneath (as seen in screenshot) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-xl mx-auto pt-4 text-left">
+        <!-- Card 1: Terracotta / Maroon Promo -->
+        <div class="bg-brand-maroon/90 border border-brand-maroonLight p-4 rounded-xl text-white">
+          <span class="block text-[10px] font-bold uppercase tracking-wider text-brand-goldLight mb-1">Promo Terbatas</span>
+          <h4 class="font-serif font-bold text-sm">Cashback s.d Rp 5.000.000</h4>
+          <p class="text-xs text-white/80 mt-1">Khusus bagi pasangan yang mengonfirmasi DP paket pada bulan ini.</p>
+        </div>
+
+        <!-- Card 2: White / Cream Info -->
+        <div class="bg-white p-4 rounded-xl text-brand-charcoal border border-brand-creamDark">
+          <span class="block text-[10px] font-bold uppercase tracking-wider text-brand-forest mb-1">Bebas Konsultasi</span>
+          <h4 class="font-serif font-bold text-sm">Konsultasi Tatap Muka / Online</h4>
+          <p class="text-xs text-brand-muted mt-1">Kami siap bertemu di lounge kantor kami atau via Zoom Meeting.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 10: FOOTER -->
+  <footer id="kontak" class="bg-[#181312] text-white/80 pt-16 pb-12 border-t border-white/10 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        
+        <!-- Col 1: Brand & Bio -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full border border-brand-gold flex items-center justify-center p-1 bg-white">
+              <svg viewBox="0 0 100 100" class="w-full h-full text-brand-maroon">
+                <path d="M 28 35 L 38 68 L 48 40 L 58 68 L 68 35" fill="none" stroke="currentColor" stroke-width="4"/>
+              </svg>
+            </div>
+            <div>
+              <span class="block font-serif text-base font-bold tracking-wider text-white uppercase">VANES</span>
+              <span class="block text-[9px] tracking-[0.2em] text-brand-gold uppercase">Wedding Organizer</span>
+            </div>
+          </div>
+
+          <p class="text-gray-400 text-xs leading-relaxed">
+            Penyelenggara dan perencana pernikahan profesional berdedikasi tinggi untuk mewujudkan hari sakral impian Anda dengan kesempurnaan estetika, ketenangan batin, dan kehangatan keluarga.
+          </p>
+
+          <div class="pt-2 text-gray-300 space-y-1.5">
+            <p><i class="fas fa-map-marker-alt text-brand-gold mr-2"></i> Jl. Senopati No. 88, Kebayoran Baru, Jakarta Selatan</p>
+            <p><i class="fas fa-phone-alt text-brand-gold mr-2"></i> +62 812-3456-7890 / (021) 7890-1234</p>
+            <p><i class="fas fa-envelope text-brand-gold mr-2"></i> hello@vaneswedding.com</p>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigasi Cepat -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-serif font-bold text-sm text-white uppercase tracking-wider">Navigasi</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#hero" class="hover:text-brand-gold transition-colors">Beranda</a></li>
+            <li><a href="#tentang-kami" class="hover:text-brand-gold transition-colors">Tentang Kami</a></li>
+            <li><a href="#paket" class="hover:text-brand-gold transition-colors">Pilihan Paket</a></li>
+            <li><a href="#mengapa-kami" class="hover:text-brand-gold transition-colors">Kenapa Vanes?</a></li>
+            <li><a href="#layanan" class="hover:text-brand-gold transition-colors">SOP & Layanan</a></li>
+            <li><a href="#portfolio" class="hover:text-brand-gold transition-colors">Portfolio</a></li>
+            <li><a href="#testimoni" class="hover:text-brand-gold transition-colors">Testimoni</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Paket Pernikahan -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-serif font-bold text-sm text-white uppercase tracking-wider">Paket Pernikahan</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#paket" class="hover:text-brand-gold transition-colors">Paket Intimate & Garden</a></li>
+            <li><a href="#paket" class="hover:text-brand-gold transition-colors">Paket Gold Modern Ballroom</a></li>
+            <li><a href="#paket" class="hover:text-brand-gold transition-colors">Paket Platinum Royal Ballroom</a></li>
+            <li><a href="#paket" class="hover:text-brand-gold transition-colors">Pernikahan Adat Jawa & Sunda</a></li>
+            <li><a href="#paket" class="hover:text-brand-gold transition-colors">Custom All-In Wedding Plan</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Jam Kerja & Sosial Media -->
+        <div class="lg:col-span-3 space-y-4">
+          <h4 class="font-serif font-bold text-sm text-white uppercase tracking-wider">Jam Operasional</h4>
+          <p class="text-gray-400">
+            Senin - Minggu: 09.00 - 20.00 WIB <br>
+            <span class="text-brand-goldLight text-[11px]">(Konsultasi tatap muka disarankan reservasi terlebih dahulu)</span>
+          </p>
+
+          <div class="pt-2">
+            <span class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Ikuti Media Sosial Kami:</span>
+            <div class="flex items-center gap-3">
+              <a href="https://instagram.com" target="_blank" class="w-9 h-9 rounded-full bg-white/10 hover:bg-brand-maroon flex items-center justify-center text-white transition-colors" aria-label="Instagram">
+                <i class="fab fa-instagram text-sm"></i>
+              </a>
+              <a href="https://tiktok.com" target="_blank" class="w-9 h-9 rounded-full bg-white/10 hover:bg-brand-maroon flex items-center justify-center text-white transition-colors" aria-label="TikTok">
+                <i class="fab fa-tiktok text-sm"></i>
+              </a>
+              <a href="https://youtube.com" target="_blank" class="w-9 h-9 rounded-full bg-white/10 hover:bg-brand-maroon flex items-center justify-center text-white transition-colors" aria-label="YouTube">
+                <i class="fab fa-youtube text-sm"></i>
+              </a>
+              <a href="https://wa.me/6281234567890" target="_blank" class="w-9 h-9 rounded-full bg-white/10 hover:bg-green-600 flex items-center justify-center text-white transition-colors" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp text-sm"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Credit -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-gray-500 gap-4">
+        <p>&copy; 2026 Vanes Wedding Organizer. Hak Cipta Dilindungi Undang-Undang.</p>
+        <p class="flex items-center gap-4">
+          <a href="#" class="hover:underline">Kebijakan Privasi</a>
+          <a href="#" class="hover:underline">Syarat & Ketentuan</a>
+          <a href="#" class="hover:underline">Sitemap</a>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON (Corner bottom right) -->
+  <div class="fixed bottom-6 right-6 z-50 flex items-center gap-3">
+    <!-- Floating chat prompt balloon -->
+    <div id="wa-balloon" class="hidden sm:flex items-center bg-white py-2 px-3.5 rounded-full shadow-xl border border-brand-creamDark text-brand-charcoal text-xs font-semibold cursor-pointer animate-bounce-slow" onclick="window.open('https://wa.me/6281234567890?text=Halo%20Vanes%20WO,%20saya%20ingin%20konsultasi%20paket%20wedding', '_blank')">
+      <span class="w-2 h-2 rounded-full bg-green-500 animate-ping mr-2"></span>
+      <span>Konsultasi Wedding Gratis</span>
+    </div>
+
+    <a href="https://wa.me/6281234567890?text=Halo%20Vanes%20WO,%20saya%20ingin%20konsultasi%20paket%20wedding" target="_blank" class="w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition-all duration-300 relative group" aria-label="Chat WhatsApp">
+      <i class="fab fa-whatsapp text-2xl"></i>
+      <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 text-white text-[10px] font-bold rounded-full flex items-center justify-center">1</span>
+    </a>
+  </div>
+
+  <!-- BOOKING / PACKAGE DETAIL MODAL DIALOG -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative transform transition-all border border-brand-gold/30">
+      
+      <!-- Close button -->
+      <button onclick="closeBookingModal()" class="absolute top-4 right-4 text-gray-400 hover:text-brand-charcoal text-xl">
+        &times;
+      </button>
+
+      <div class="text-left space-y-4">
+        <span class="inline-block px-3 py-1 rounded-full bg-brand-cream text-brand-maroon text-[11px] font-bold uppercase tracking-wider">
+          Konfirmasi Pilihan Paket
+        </span>
+        <h3 id="modal-pkg-name" class="font-serif text-2xl font-bold text-brand-charcoal">
+          Nama Paket
+        </h3>
+        <p class="text-xs text-brand-muted">
+          Estimasi: <strong id="modal-pkg-price" class="text-brand-maroon text-sm font-serif">Rp 0</strong>
+        </p>
+
+        <form id="modal-form" onsubmit="handleModalSubmit(event)" class="space-y-3 pt-2">
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-brand-muted mb-1">Nama Anda / Pasangan</label>
+            <input type="text" id="modal-input-name" required placeholder="Contoh: Rian & Bella" class="w-full px-3.5 py-2 rounded-lg border border-brand-creamDark text-xs focus:ring-2 focus:ring-brand-maroon outline-none">
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-brand-muted mb-1">Nomor WhatsApp Aktif</label>
+            <input type="tel" id="modal-input-phone" required placeholder="Contoh: 081234567890" class="w-full px-3.5 py-2 rounded-lg border border-brand-creamDark text-xs focus:ring-2 focus:ring-brand-maroon outline-none">
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-brand-muted mb-1">Rencana Tanggal & Lokasi Acara</label>
+            <input type="text" id="modal-input-venue" placeholder="Contoh: Oktober 2026 di Jakarta" class="w-full px-3.5 py-2 rounded-lg border border-brand-creamDark text-xs focus:ring-2 focus:ring-brand-maroon outline-none">
+          </div>
+
+          <button type="submit" class="w-full mt-4 py-3 rounded-full bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-2">
+            <i class="fab fa-whatsapp text-sm"></i>
+            <span>Lanjutkan Konsultasi ke WhatsApp</span>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>

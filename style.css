@@ -1,0 +1,124 @@
+/* ==========================================================================
+   VANES WEDDING ORGANIZER - CUSTOM STYLES
+   ========================================================================== */
+
+/* Custom Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF6F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #C5A880;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7E2432;
+}
+
+/* Yellow Highlighter Effect (Identical to screenshot) */
+.hl-yellow {
+  position: relative;
+  display: inline;
+  background: linear-gradient(120deg, rgba(254, 240, 138, 0.85) 0%, rgba(253, 224, 71, 0.95) 100%);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: #1F1A18;
+}
+
+/* Slow Spin Animation for Crest */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 30s linear infinite;
+}
+
+/* Floating Bounce Slow for WA Prompt */
+@keyframes bounceSlow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-bounce-slow {
+  animation: bounceSlow 3s ease-in-out infinite;
+}
+
+/* Active Navigation Link Indicator */
+.nav-link.active {
+  color: #7E2432;
+  font-weight: 700;
+  position: relative;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #7E2432;
+  border-radius: 2px;
+}
+
+/* Category Filter Active Tab */
+.filter-tab.active {
+  background-color: #7E2432 !important;
+  color: #FFFFFF !important;
+  border-color: #7E2432 !important;
+}
+
+/* Package Card Transition */
+.package-card {
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.package-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Modal Open Transition */
+#booking-modal.show {
+  display: flex !important;
+  animation: fadeIn 0.25s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Subtle image shadow hover */
+.img-hover-zoom {
+  transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.img-hover-zoom:hover {
+  transform: scale(1.04);
+}
